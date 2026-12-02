@@ -1144,6 +1144,7 @@ body.menu-open .header__burger span:nth-child(3) {
 }
 
 .work-card__thumbnail img[src="/works/audio-visual-temporal-forgery-localization/figure-1.png"] {
+  display: block;
   object-fit: contain;
   background-color: white;
 }
@@ -1210,11 +1211,6 @@ body.menu-open .header__burger span:nth-child(3) {
   aspect-ratio: auto;
 }
 
-/* Leave room for the description overlay below Figure 1. */
-.works__grid.gallery .work-card__thumbnail img[src="/works/audio-visual-temporal-forgery-localization/figure-1.png"] {
-  object-position: center 10%;
-}
-
 /* Text content with brightness-normalized background */
 .works__grid.gallery .work-card__content {
   position: absolute;
@@ -1230,6 +1226,18 @@ body.menu-open .header__burger span:nth-child(3) {
 }
 
 .works__grid.gallery .work-card__title { margin-bottom: 0; }
+
+/* Give Figure 1 the space above the card text. */
+.works__grid.gallery .work-card[href="/works/audio-visual-temporal-forgery-localization.html"] > .work-card__thumbnail {
+  position: static;
+  flex: 1 1 0;
+  min-height: 0;
+}
+
+.works__grid.gallery .work-card[href="/works/audio-visual-temporal-forgery-localization.html"] > .work-card__content {
+  position: static;
+  flex: none;
+}
 
 
 

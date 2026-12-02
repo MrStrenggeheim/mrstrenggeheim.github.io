@@ -3,6 +3,7 @@ title: "Audio-Visual Temporal Forgery Localization without Training on Deepfakes
 subtitle: "A self-supervised method that identifies when forgery occurs in audio and video without training on generated deepfakes."
 date: 2026-12-02
 type: publication
+tags: [CV]
 thumbnail: /works/audio-visual-temporal-forgery-localization/figure-1.png
 ---
 
