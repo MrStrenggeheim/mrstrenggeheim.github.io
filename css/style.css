@@ -955,12 +955,49 @@ body.menu-open .header__burger span:nth-child(3) {
   border-bottom: none;
 }
 
-.cv__entry-row {
+.cv__entry {
+  --cv-logo-width: 3rem;
+  --cv-logo-gap: var(--space-md);
+  --cv-columns: minmax(9rem, 11rem) var(--cv-logo-width) minmax(0, 1fr);
+}
+.cv__entry-heading, .cv__entry-row {
   display: grid;
-  grid-template-columns: 12em 1fr;
-  gap: var(--space-lg);
+  grid-template-columns: var(--cv-columns);
+  column-gap: var(--cv-logo-gap);
   align-items: baseline;
 }
+.cv__entry-meta { display: contents; }
+.cv__entry-meta > :first-child { grid-area: 1 / 1; }
+.cv__entry-meta > :nth-child(2) { grid-area: 2 / 1; }
+.cv__entry-heading .cv__title { grid-area: 1 / 3; }
+.cv__entry-heading .cv__subtitle { grid-area: 2 / 3; margin: 0; }
+.cv__logo {
+  grid-area: 1 / 2 / 3 / 3;
+  align-self: center;
+  height: 2.5rem;
+  display: grid;
+  place-items: center;
+}
+.cv__logo img { display: block; width: 100%; height: 100%; object-fit: contain; min-height: 0; }
+.cv__entry-details, .cv__entry-heading + .cv__entry-row { margin-top: var(--space-xs); }
+.cv__entry-row .cv__content { grid-column: 3; }
+.cv__logo .cv__logo-dark,
+[data-theme="dark"] .cv__logo .cv__logo-light { display: none; }
+[data-theme="dark"] .cv__logo .cv__logo-dark { display: block; }
+@media (max-width: 768px) {
+  .cv__entry { --cv-logo-width: 2.5rem; --cv-logo-gap: .75rem; --cv-columns: var(--cv-logo-width) minmax(0, 1fr); }
+  .cv__entry-meta { grid-area: 1 / 2; display: flex; flex-wrap: wrap; column-gap: var(--space-sm); padding-bottom: var(--space-xs); }
+  .cv__entry-heading .cv__title { grid-area: 2 / 2; }
+  .cv__entry-heading .cv__subtitle { grid-area: 3 / 2; }
+  .cv__logo { grid-area: 2 / 1 / 4 / 2; }
+  .cv__entry-row > * { grid-column: 2; }
+  .cv__entry-row .cv__content { grid-column: 2; }
+}
+.cv__logo:is(.cv__logo--studienstiftung-mark, .cv__logo--graf-rasso-mark) {
+  width: 2.5rem;
+  justify-self: center;
+}
+[data-theme="dark"] .cv__logo--jane-street-mark img { filter: invert(1); }
 
 .cv__location {
   color: var(--text-muted);
@@ -1004,13 +1041,6 @@ body.menu-open .header__burger span:nth-child(3) {
 
 .cv__list a {
   color: inherit;
-}
-
-@media (max-width: 768px) {
-  .cv__entry-row {
-    grid-template-columns: 1fr;
-    gap: var(--space-xs);
-  }
 }
 
 /* ============================================

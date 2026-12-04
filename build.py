@@ -17,6 +17,7 @@ import re
 from datetime import datetime, date as calendar_date
 from pathlib import Path
 from urllib.request import urlopen, Request
+from html import escape
 from html.parser import HTMLParser
 import subprocess
 import xml.etree.ElementTree as ET
@@ -740,6 +741,20 @@ CV_TEMPLATE = """<!DOCTYPE html>
 """
 
 
+def cv_logo(entry):
+    filename = entry.get("logo")
+    if not filename:
+        return ""
+    label = escape(entry.get("logo_label", ""), quote=True)
+    tooltip = f' title="{label}"' if label else ""
+    dark = entry.get("logo_dark")
+    light_class = ' class="cv__logo-light"' if dark else ""
+    images = f'<img{light_class} src="/assets/cv-logos/{escape(filename)}" alt="{label}"{tooltip}>'
+    if dark:
+        images += f'<img class="cv__logo-dark" src="/assets/cv-logos/{escape(dark)}" alt="{label}"{tooltip}>'
+    return f'<span class="cv__logo cv__logo--{escape(Path(filename).stem)}">{images}</span>'
+
+
 def build_cv():
     """Generate cv.html from content/cv.yaml."""
     print("🔨 Building CV...")
@@ -769,14 +784,9 @@ def build_cv():
             elif entry.get("date"):
                 entry_meta = f'<p class="cv__date">{entry["date"]}</p>'
             
-            rows_html += f'''
-                        <div class="cv__entry-row">
-                            {entry_meta}
-                            <h3 class="cv__title">{entry_title}</h3>
-                        </div>'''
-            
-            # Subtitle rows: (date or location) | subtitle + description/items
-            for sub in subentries:
+            heading_date = ""
+            heading_subtitle = ""
+            for index, sub in enumerate(subentries):
                 sub_meta = ""
                 if sub.get("date"):
                     sub_meta = f'<p class="cv__date">{sub["date"]}</p>'
@@ -786,6 +796,11 @@ def build_cv():
                 sub_content = ""
                 if sub.get("subtitle"):
                     sub_content += f'<p class="cv__subtitle">{sub["subtitle"]}</p>'
+                if index == 0:
+                    heading_date = sub_meta if (sub.get("date") or sub.get("location") or "").strip() else ""
+                    heading_subtitle = sub_content
+                    sub_meta = ""
+                    sub_content = ""
                 if sub.get("description"):
                     sub_content += f'<p class="cv__description">{sub["description"]}</p>'
                 if sub.get("items"):
@@ -800,14 +815,21 @@ def build_cv():
                             items_html += f'<li>{item_html}</li>'
                     sub_content += f'<ul class="cv__list">{items_html}</ul>'
                 
+                if not sub_content and not sub_meta:
+                    continue
                 rows_html += f'''
                         <div class="cv__entry-row">
-                            {sub_meta}
-                            <div class="cv__content">{sub_content}</div>
+                            {sub_meta}<div class="cv__content">{sub_content}</div>
                         </div>'''
             
             entries_html += f'''
-                    <article class="cv__entry">{rows_html}
+                    <article class="cv__entry">
+                        <div class="cv__entry-heading">
+                            <div class="cv__entry-meta">{entry_meta}{heading_date}</div>
+                            {cv_logo(entry)}
+                            <h3 class="cv__title">{entry_title}</h3>
+                            {heading_subtitle}
+                        </div>{rows_html}
                     </article>'''
         
         sections_html += f"""

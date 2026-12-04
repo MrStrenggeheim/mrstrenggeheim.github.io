@@ -2,6 +2,7 @@ sections:
   - title: Work Experience
     entries:
       - title: "Databricks"
+        logo: databricks.png
         location: "Berlin, Germany"
         subentries:
           - subtitle: "Software Engineering Intern"
@@ -9,6 +10,7 @@ sections:
             description: "Lakeguard Isolation"
 
       - title: "Stripe"
+        logo: stripe.svg
         location: "Dublin, Ireland"
         subentries:
           - subtitle: "Software Engineering Intern"
@@ -16,6 +18,8 @@ sections:
             description: "Local Payment Methods"
 
       - title: "BMW Group"
+        logo: bmw-group.svg
+        logo_dark: bmw-group-dark.svg
         location: "Munich, Germany"
         subentries:
           - subtitle: "Vehicle Data Analytics"
@@ -26,6 +30,8 @@ sections:
               - "Gained hands-on experience in cloud infrastructure and DevOps to ensure scalable and reliable deployment"
 
       - title: "Oliver Ruhnau Research Group"
+        logo: ruhnau.svg
+        logo_label: "Hertie School — Oliver Ruhnau’s research affiliation"
         location: "Remote"
         subentries:
           - subtitle: "Data Analytics Assistant"
@@ -35,6 +41,8 @@ sections:
               - "Relevant publication: [doi 10.1109/EEM58374.2023.10161914](http://doi.org/10.1109/EEM58374.2023.10161914)"
 
       - title: "Technical University of Munich"
+        logo: tum-mark.svg
+        logo_dark: tum-mark-dark.svg
         location: "Munich, Germany"
         subentries:
           - subtitle: "Teaching Assistant – Probability Theory"
@@ -46,6 +54,8 @@ sections:
     entries:
       - location: "Munich, Germany" 
         title: "Technical University of Munich"
+        logo: tum-mark.svg
+        logo_dark: tum-mark-dark.svg
         subentries:
           - subtitle: "M.Sc. Computer Science"
             date: "Apr 2024 – Present"
@@ -61,6 +71,7 @@ sections:
               - "Practical: Cloud Software Engineering"
 
       - title: "University College Dublin"
+        logo: ucd.svg
         location: "Dublin, Ireland"
         subentries:
           - subtitle: "Erasmus Exchange Semester"
@@ -71,6 +82,7 @@ sections:
               - "Focus on Data Analytics and Artificial Intelligence"
 
       - title: "Graf-Rasso-Gymnasium"
+        logo: graf-rasso-mark.png
         location: "Fürstenfeldbruck, Germany"
         subentries:
           - subtitle: "Abitur"
@@ -82,6 +94,7 @@ sections:
   - title: Volunteering
     entries:
       - title: "Studienstiftung des deutschen Volkes"
+        logo: studienstiftung-mark.svg
         location: "Munich, Germany"
         subentries:
           - subtitle: "Spokesperson"
@@ -91,6 +104,7 @@ sections:
               - "Responsible for organizing local activities and events of the local group of more than 1000 scholarship holders"
 
       - title: "Studienstiftung des deutschen Volkes"
+        logo: studienstiftung-mark.svg
         location: "Munich, Germany"
         subentries:
           - subtitle: "Education Ambassador"
@@ -100,17 +114,20 @@ sections:
   - title: "Certifications & Awards"
     entries:
       - title: "Quantitative Trading Camp"
+        logo: jane-street-mark.svg
         date: "Apr 2024"
         subentries:
           - subtitle: "Jane Street"
             date: " "
       - title: "Scholarship Recipient"
+        logo: studienstiftung-mark.svg
         date: "Mar 2021"
         subentries:
           - subtitle: "Studienstiftung des deutschen Volkes"
             date: " "
             description: "Merit-based scholarship (selectivity 0.4%) for German high school students"
       - title: "Summer Academy for Gifted Students"
+        logo: bavarian-education-mark.svg
         date: "Jul 2019"
         subentries:
           - subtitle: "Bavarian Ministry of Education"
