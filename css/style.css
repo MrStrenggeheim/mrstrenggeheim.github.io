@@ -66,7 +66,8 @@
   --focus-width: 2px;
   --motion-fast: 160ms;
   --motion-standard: 240ms;
-  --theme-transition: background-color 0.3s ease, color 0.3s ease;
+  --theme-fade: 300ms ease;
+  --theme-transition: background-color var(--theme-fade), color var(--theme-fade);
   --ease-out: cubic-bezier(0.2, 0, 0, 1);
   --surface-selected: color-mix(in srgb, var(--accent) 14%, var(--bg-secondary));
   --surface-selected-hover: color-mix(in srgb, var(--accent) 24%, var(--bg-secondary));
@@ -2840,6 +2841,32 @@ body.bufo-preview-open {
 }
 
 /* Respect reader preferences across all shared interactions. */
+@media (prefers-reduced-motion: no-preference) {
+  /* The snapshots blend the entire viewport, including gradients and themed artwork. */
+  .theme-crossfade::view-transition { pointer-events: none; }
+  .theme-crossfade::view-transition-old(root) { animation: none; }
+  .theme-crossfade::view-transition-new(root) {
+    animation: theme-fade-in var(--theme-fade) both;
+    mix-blend-mode: normal;
+  }
+  .theme-crossfade::view-transition-group(root) { animation: none; }
+  .theme-crossfade *,
+  .theme-crossfade *::before,
+  .theme-crossfade *::after { transition-duration: 0s !important; }
+
+  /* Color interpolation for browsers without view transitions. */
+  .theme-color-fade *,
+  .theme-color-fade *::before,
+  .theme-color-fade *::after {
+    transition: var(--theme-transition), border-color var(--theme-fade),
+      fill var(--theme-fade), stroke var(--theme-fade) !important;
+  }
+}
+@keyframes theme-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }

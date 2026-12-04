@@ -32,12 +32,37 @@
         toggle.setAttribute('aria-label', theme === DARK ? 'Switch to light mode' : 'Switch to dark mode');
     }
 
-    // Toggle theme
+    let activeTransition;
+    let fallbackTimer;
+
     function toggleTheme() {
-        const current = document.documentElement.getAttribute('data-theme') || DARK;
-        const next = current === DARK ? LIGHT : DARK;
+        const root = document.documentElement;
+        const next = getStoredTheme() === DARK ? LIGHT : DARK;
         localStorage.setItem(STORAGE_KEY, next);
-        applyTheme(next);
+
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            applyTheme(next);
+            return;
+        }
+
+        if (!document.startViewTransition) {
+            root.classList.add('theme-color-fade');
+            applyTheme(next);
+            clearTimeout(fallbackTimer);
+            fallbackTimer = setTimeout(() => root.classList.remove('theme-color-fade'), 300);
+            return;
+        }
+
+        // Capture the old page, then fade in the new theme as one image.
+        root.classList.add('theme-crossfade');
+        const transition = document.startViewTransition(() => applyTheme(getStoredTheme()));
+        activeTransition = transition;
+        transition.finished.finally(() => {
+            if (activeTransition === transition) {
+                root.classList.remove('theme-crossfade');
+                activeTransition = undefined;
+            }
+        });
     }
 
     // Initialize on DOM ready
