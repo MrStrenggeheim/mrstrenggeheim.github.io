@@ -66,6 +66,7 @@
   --focus-width: 2px;
   --motion-fast: 160ms;
   --motion-standard: 240ms;
+  --theme-transition: background-color 0.3s ease, color 0.3s ease;
   --ease-out: cubic-bezier(0.2, 0, 0, 1);
   --surface-selected: color-mix(in srgb, var(--accent) 14%, var(--bg-secondary));
   --surface-selected-hover: color-mix(in srgb, var(--accent) 24%, var(--bg-secondary));
@@ -159,7 +160,7 @@ body {
   line-height: var(--line-height-body);
   color: var(--text-primary);
   background-color: var(--bg-primary);
-  transition: background-color 0.3s ease, color 0.3s ease;
+  transition: var(--theme-transition);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -2078,6 +2079,14 @@ body.menu-open .header__burger span:nth-child(3) {
    ============================================ */
 
 /* Override Prism theme to match site colors */
+.article__content :is(pre, code, .token),
+.line-numbers-rows > span::before {
+  transition: var(--theme-transition);
+}
+.line-numbers .line-numbers-rows {
+  transition: border-color 0.3s ease;
+}
+
 pre[class*="language-"],
 code[class*="language-"] {
   font-family: var(--font-mono);
@@ -2170,7 +2179,7 @@ div.code-toolbar>.toolbar>.toolbar-item>.copy-to-clipboard-button {
   text-shadow: none;
   font: inherit;
   cursor: pointer;
-  transition: background-color var(--motion-fast) var(--ease-out), color var(--motion-fast) var(--ease-out);
+  transition: var(--theme-transition);
 }
 
 div.code-toolbar>.toolbar>.toolbar-item>.copy-to-clipboard-button:is(:hover, :focus-visible) {
