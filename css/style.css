@@ -103,6 +103,10 @@
   --preview-blur: var(--space-sm);
   --tracking-label: 0.25em;
   --code-gutter: calc(var(--space-lg) + var(--space-md));
+  --code-keyword-light: #853b16;
+  --code-string-light: #27623e;
+  --code-value-light: #18548a;
+  --code-name-light: #69418c;
 
   /* Breakpoints - consolidated from 6 to 3 */
   --bp-sm: 480px;
@@ -2083,6 +2087,41 @@ code[class*="language-"] {
 }
 
 
+/* Darcula supplies the dark palette. Follow the site toggle for light blocks. */
+[data-theme="light"] pre[class*="language-"] {
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+}
+[data-theme="light"] pre code[class*="language-"],
+[data-theme="light"] pre .token:is(.attr-name, .operator, .punctuation),
+[data-theme="light"] pre code .token.attr-value .token.punctuation,
+[data-theme="light"] pre code.language-css .token.property + .token.punctuation {
+  color: var(--text-primary);
+}
+[data-theme="light"] pre .token:is(.comment, .prolog, .cdata, .doctype),
+[data-theme="light"] .line-numbers-rows > span::before {
+  color: var(--text-secondary);
+}
+[data-theme="light"] pre .token:is(.atrule, .boolean, .delimiter, .important, .keyword, .selector, .tag) {
+  color: var(--code-keyword-light);
+}
+[data-theme="light"] pre .token:is(.attr-value, .char, .string, .regex, .inserted) {
+  color: var(--code-string-light);
+}
+[data-theme="light"] pre .token:is(.builtin, .entity, .number, .symbol, .url) {
+  color: var(--code-value-light);
+}
+[data-theme="light"] pre code .token:is(.constant, .property, .variable, .function, .id),
+[data-theme="light"] pre code.language-css .token.selector > .token {
+  color: var(--code-name-light);
+}
+[data-theme="light"] pre .token:is(.regex, .inserted) { background: #e2efe5; }
+[data-theme="light"] pre .token.deleted { color: #892f38; background: #fae5e6; }
+[data-theme="light"] pre[class*="language-"] ::selection {
+  color: var(--text-primary);
+  background: #bfd9f3;
+}
+
 /* Line numbers - non-selectable */
 .line-numbers .line-numbers-rows {
   user-select: none;
@@ -2123,7 +2162,7 @@ div.code-toolbar>.toolbar>.toolbar-item>.copy-to-clipboard-button {
   width: var(--control-height);
   height: var(--control-height);
   background: transparent;
-  color: color-mix(in srgb, var(--preview-overlay-text) 70%, transparent);
+  color: var(--text-secondary);
   border: 0;
   border-radius: var(--radius-control);
   padding: var(--space-sm);
