@@ -1,0 +1,1747 @@
+{
+  "schemaVersion": 1,
+  "grid": 10,
+  "tensorShape": "square",
+  "nodes": [
+    {
+      "id": "w0-0",
+      "kind": "down-w",
+      "label": "W",
+      "x": -1,
+      "y": 13,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-4e4a29fa-3b68-4c0d-92b0-862df2277a13",
+          "index": "i-6d855877-a660-40e8-9ee8-faee048b4cc9",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-3ea65453-786d-4782-ac51-e235f5860f48",
+          "index": "i-061d6a43-6add-4403-b97c-436eddd0158c",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-456ab432-353f-4127-9c62-905385c773ed",
+          "index": "i-5804ed1b-a52d-4199-86b1-7be443c82c90",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "w0-1",
+      "kind": "down-w",
+      "label": "W",
+      "x": 15,
+      "y": 13,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-02f85b2a-fd69-4711-a503-d1ac104d0d69",
+          "index": "i-28ed52da-9d7f-4872-b79f-cf556e908927",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-09e49b76-629b-407f-a21f-90831d62d560",
+          "index": "i-7e9dfdb7-7a4a-4ef1-b5d6-5d38a46af26b",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-f46ef3fe-09c3-4733-833a-f867513d2e43",
+          "index": "i-bec7176d-cc29-42f6-99e7-1bc9a6527c0b",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "w0-2",
+      "kind": "down-w",
+      "label": "W",
+      "x": 31,
+      "y": 13,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-2ef10d67-7f59-4567-98ae-a8609be4b66d",
+          "index": "i-4bdc1107-71c0-4c38-b618-5157b3b6c346",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-f1b3631a-0dcf-442e-b9a2-98cb23144e66",
+          "index": "i-3fedfaa1-eea2-4146-832f-4f7bb7846a46",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-432b7603-a418-40b0-ae9f-39f732f05969",
+          "index": "i-05fc72ad-87d8-4a05-ada7-68ffe7adec4d",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "w0-3",
+      "kind": "down-w",
+      "label": "W•",
+      "x": 47,
+      "y": 13,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-d0c6b49f-c0cb-4d9c-b34a-d841ca59c36d",
+          "index": "i-a6787cf6-8fe1-4328-9ed1-7bd609ede0c3",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-d207544c-f78f-4970-af74-2b58c1936c59",
+          "index": "i-e21b2550-9e04-40cf-9eec-a4fd3194b7c3",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-0923133e-16dc-4997-b0b5-5a7be148652b",
+          "index": "i-822a99df-9a7a-4d84-acb1-3a6a502f5b73",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "w0-4",
+      "kind": "down-w",
+      "label": "W",
+      "x": 63,
+      "y": 13,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-8ad55e3c-d958-4e4f-973a-f9c1def31084",
+          "index": "i-43068fe1-4a3f-422f-9b87-bdcd864a1bc6",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-8c44153b-3d34-4bb2-b1d8-16c5f1e14455",
+          "index": "i-cdbdfc9d-4c1e-4a93-a5a5-0393f0edcde5",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-908dc7ec-13a6-4c87-9f15-d0cff44ce6e1",
+          "index": "i-cb19b4b9-014c-4094-a0e9-2f2e9ae3cffc",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "w0-5",
+      "kind": "down-w",
+      "label": "W",
+      "x": 79,
+      "y": 13,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-236548b3-67b4-4933-865f-a3334815aa20",
+          "index": "i-82d1ab7e-f358-46a8-a17c-c407dfde37cd",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-5b643f4b-69ed-4b03-9599-dfaab7bec8bf",
+          "index": "i-bbcb1a7a-23b3-40bb-a4ba-d60af781a4fe",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-c9d5fe14-294a-4dc2-a7c4-31cc86980d67",
+          "index": "i-ce659f91-f57b-494c-af22-bb09221c2a46",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "w0-6",
+      "kind": "down-w",
+      "label": "W",
+      "x": 95,
+      "y": 13,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-f04d7dca-2336-4a79-83d3-478bf63e641e",
+          "index": "i-9a9a72c0-6462-4420-9a3c-28f765cab119",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-4276d556-eed0-4422-970f-22b5055c916d",
+          "index": "i-c47a270c-40b7-41f4-bd4b-6f92de3069fd",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-e56d7765-f36a-426f-adec-737c8f76c442",
+          "index": "i-32560e01-523f-46c3-96d2-7fb3c029b6ad",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "w0-7",
+      "kind": "down-w",
+      "label": "W",
+      "x": 111,
+      "y": 13,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-cecec57a-be97-4709-87e2-aca3216bf070",
+          "index": "i-177c47ea-b3e8-4a15-82c8-551707842d01",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-7e81fc34-5d05-49a8-868e-56e5bed5e806",
+          "index": "i-efca8f91-948b-4a39-b6a1-944824eff332",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-4036e06b-889a-484c-8fa7-7117c4dae86e",
+          "index": "i-b2404cbd-9671-4f35-a4a0-cdf579387e50",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "u0-0",
+      "kind": "tensor",
+      "label": "U",
+      "x": -9,
+      "y": 5,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-609acb98-009f-4619-bfd0-0572e36b7fb6",
+          "index": "i-6d855877-a660-40e8-9ee8-faee048b4cc9",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-8ef61ad4-70f1-4a3c-a6c3-47ed070de0f2",
+          "index": "i-03ac3698-0fd3-41db-8588-655c9c970144",
+          "side": "left",
+          "port": {
+            "side": "left",
+            "slot": 2
+          }
+        },
+        {
+          "id": "a-516baf5c-a3f2-481f-9d49-1ec2cf768f92",
+          "index": "i-abc9eb99-85d8-45f9-90d5-0c8647ad1e00",
+          "side": "left",
+          "port": {
+            "side": "left",
+            "slot": 8
+          }
+        },
+        {
+          "id": "a-f662d149-b7ff-4462-bef1-92f4774f871d",
+          "index": "i-7e24fee3-db3e-490d-a59e-ded9dc5177f6",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "u0-1",
+      "kind": "tensor",
+      "label": "U",
+      "x": 7,
+      "y": 5,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-09914c24-91c4-498b-b42f-3971caa91992",
+          "index": "i-061d6a43-6add-4403-b97c-436eddd0158c",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-29a2ea7d-61c6-4176-baec-b3153928e3c9",
+          "index": "i-28ed52da-9d7f-4872-b79f-cf556e908927",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-6526f996-1bde-49e3-8a9d-617fe704b2fe",
+          "index": "i-59c2b927-6d34-4128-a9bb-c73571b0770d",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-124dc3a9-ec3a-4efd-86d5-5cda4ddc3e81",
+          "index": "i-377553a5-97fa-4ec4-851e-daa1dcaab4dd",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "u0-2",
+      "kind": "tensor",
+      "label": "U",
+      "x": 23,
+      "y": 5,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-7b354c26-2d3d-4f32-96dc-5a1a9f584772",
+          "index": "i-7e9dfdb7-7a4a-4ef1-b5d6-5d38a46af26b",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-57a0b48a-bc25-4859-a054-072823304b1f",
+          "index": "i-4bdc1107-71c0-4c38-b618-5157b3b6c346",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-b981f542-7229-4a21-9c33-e1f85cff03f5",
+          "index": "i-16ea76f8-4bfa-4e7d-9ca6-170d517981c7",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-52327ba3-f9eb-406e-8644-934fa57dc55f",
+          "index": "i-48da631a-4f7e-4063-892a-aaadb583cb1d",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "u0-3",
+      "kind": "tensor",
+      "label": "U",
+      "x": 39,
+      "y": 5,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-e6a24ffd-54fb-4b6a-9e5b-aa25eef874c4",
+          "index": "i-3fedfaa1-eea2-4146-832f-4f7bb7846a46",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-72e73546-665e-4915-8532-139b654a1f95",
+          "index": "i-a6787cf6-8fe1-4328-9ed1-7bd609ede0c3",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-a112fb20-a3c7-4303-874b-d9d5521f5275",
+          "index": "i-2deae599-8ffc-4f2f-855a-cd96041b5254",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-2c062741-0e43-4eb3-a4b5-257917c5237c",
+          "index": "i-d58b348b-676b-4cc9-a763-f41e1b7f0fa2",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "u0-4",
+      "kind": "tensor",
+      "label": "U",
+      "x": 55,
+      "y": 5,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-f50de746-1d32-4a93-a41e-cfd3c64cecd2",
+          "index": "i-e21b2550-9e04-40cf-9eec-a4fd3194b7c3",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-d68006f8-db37-4d16-837b-944db819a022",
+          "index": "i-43068fe1-4a3f-422f-9b87-bdcd864a1bc6",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-0b2c96de-c38d-4660-920d-c6673e66fa56",
+          "index": "i-b5701377-0517-4560-bc18-61c6d3b64e8c",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-9633a24e-ac8d-47b1-935c-fc2ae723ec18",
+          "index": "i-45cb450e-cf28-4197-bece-1fce6dda69b3",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "u0-5",
+      "kind": "tensor",
+      "label": "U",
+      "x": 71,
+      "y": 5,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-e300d8fd-8cfb-4adc-a55e-ee6d46037cf1",
+          "index": "i-cdbdfc9d-4c1e-4a93-a5a5-0393f0edcde5",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-f50de1d6-f743-404f-bf7c-d4b7c335eee0",
+          "index": "i-82d1ab7e-f358-46a8-a17c-c407dfde37cd",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-ed3bf49e-8b4d-4869-9703-607727996ffc",
+          "index": "i-80b99fa5-32f4-4079-a348-5c1e4458d95e",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-968d7136-edf0-4606-bed3-992ea5e906df",
+          "index": "i-45b60262-7367-4c4e-8625-759f5d4b7a25",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "u0-6",
+      "kind": "tensor",
+      "label": "U",
+      "x": 87,
+      "y": 5,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-76999b49-72c9-42dd-bac5-bfd512236e03",
+          "index": "i-bbcb1a7a-23b3-40bb-a4ba-d60af781a4fe",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-a872b2d0-fccb-420a-987c-80d73405a112",
+          "index": "i-9a9a72c0-6462-4420-9a3c-28f765cab119",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-ab55e3ae-514e-47e2-a960-1dc3955dc8c5",
+          "index": "i-3c1fa2a1-e5e8-4b43-afb9-1668902a154a",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-870a5b18-7829-4481-92f9-fbbafc120bd0",
+          "index": "i-88b16c8e-9347-43db-9b4c-e862e7efc11a",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "u0-7",
+      "kind": "tensor",
+      "label": "U",
+      "x": 103,
+      "y": 5,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-3b8f2a23-8441-4548-9e82-6c666caf141a",
+          "index": "i-c47a270c-40b7-41f4-bd4b-6f92de3069fd",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-044f7644-ef33-46c0-ba89-2cf17e316efa",
+          "index": "i-177c47ea-b3e8-4a15-82c8-551707842d01",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-d017ec5c-e9c4-478a-821e-428f2cb529dc",
+          "index": "i-1e8031d5-93b5-4134-9933-523a2bc0c591",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-23dd4255-ef68-46d4-8f6f-63d88ad26867",
+          "index": "i-e7d91684-2650-4e8c-ad0a-62d487da7154",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "u0-8",
+      "kind": "tensor",
+      "label": "U",
+      "x": 119,
+      "y": 5,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-5667dd8b-8b98-41a8-834c-b63b9b01a2a7",
+          "index": "i-efca8f91-948b-4a39-b6a1-944824eff332",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-458cea13-cd14-44fc-8c9f-c7efea3dc8fc",
+          "index": "i-6cec23d5-4512-4fae-94a9-5569b2a40e3a",
+          "side": "right",
+          "port": {
+            "side": "right",
+            "slot": 2
+          }
+        },
+        {
+          "id": "a-4b40ecf2-2bee-4013-a69a-f3171a9352d5",
+          "index": "i-06be49f1-5048-44fc-8bbf-600fac092ab4",
+          "side": "right",
+          "port": {
+            "side": "right",
+            "slot": 8
+          }
+        },
+        {
+          "id": "a-79c9df32-ccb2-4461-9e11-46094153f981",
+          "index": "i-897437cd-c938-4e90-b06a-be3cb5b03896",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "w1-0",
+      "kind": "down-w",
+      "label": "W",
+      "x": 7,
+      "y": 31,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-9dbe0fc6-6902-42f0-9e95-3918e72a41a1",
+          "index": "i-e6646af2-ddc5-4617-bcec-bee4ecffaa65",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-046c3ea7-ee5b-46a8-963b-0e69c5805460",
+          "index": "i-bb6684fb-ad70-49e1-b102-244bab37a566",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-0f8f7038-e4ca-4d34-9b7e-a5adf85a5b88",
+          "index": "i-1b7529d4-83a8-4cf0-bf9a-64f5d6b8061a",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "w1-1",
+      "kind": "down-w",
+      "label": "W•",
+      "x": 39,
+      "y": 31,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-f5c21ccf-ed90-4335-8505-8fbc7a4c0889",
+          "index": "i-b0309a2a-1381-4100-82e0-73e2db21e7c0",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-16d364b5-7a29-46eb-858f-b7ca27a8130d",
+          "index": "i-f5fba9e3-3d13-4174-93ba-15e29f31feef",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-4ec0d63b-483d-4304-a3b7-c0b2012ce3a8",
+          "index": "i-5b56f880-c776-45b9-ae1b-69549a8d9fb7",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "w1-2",
+      "kind": "down-w",
+      "label": "W•",
+      "x": 71,
+      "y": 31,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-2a368540-0c81-4931-a9d6-ab43579c06eb",
+          "index": "i-ff482c95-7494-4155-b31d-f8eedcccc5a1",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-ac32aaba-646c-437b-a2dc-58711bbf4a2c",
+          "index": "i-098caeba-6e7d-48ec-be58-8428d37f9bbc",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-0b87c73b-9a46-42c6-a0de-499ba49ce6d2",
+          "index": "i-539ac49c-55d1-4e1f-97f2-6a4421a763f4",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "w1-3",
+      "kind": "down-w",
+      "label": "W",
+      "x": 103,
+      "y": 31,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-44b9406b-65e7-48bb-9b4a-71671f4c628d",
+          "index": "i-37522b46-9d36-4664-9bf2-5609fa7cefa1",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-a6762919-4753-4ec3-8139-a145c721be9f",
+          "index": "i-ee5086eb-040c-4a52-ac7a-b7986a78b6df",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-69cf5a2b-d912-435e-92dd-80e8ade9b91e",
+          "index": "i-36f6ef06-57de-4e9a-945a-2cb44c57ab29",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "u1-0",
+      "kind": "tensor",
+      "label": "U",
+      "x": -9,
+      "y": 23,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-119b4665-6d98-46dd-b022-815ca149baee",
+          "index": "i-e6646af2-ddc5-4617-bcec-bee4ecffaa65",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-c2d28a85-e272-40f3-872d-bb23306c3e12",
+          "index": "i-5804ed1b-a52d-4199-86b1-7be443c82c90",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-1336897f-2dd7-449f-b1cf-38cdf440b29d",
+          "index": "i-697ff425-3112-4692-a5a4-484402f8fefd",
+          "side": "left",
+          "port": {
+            "side": "left",
+            "slot": 2
+          }
+        },
+        {
+          "id": "a-6885b024-50ad-469e-8838-d4de3172600f",
+          "index": "i-5c5c2c3f-3530-4222-98f3-2fb2d0e92fd3",
+          "side": "left",
+          "port": {
+            "side": "left",
+            "slot": 8
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "u1-1",
+      "kind": "tensor",
+      "label": "U",
+      "x": 23,
+      "y": 23,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-52e1339d-c124-4d18-82a9-8c4f45f39442",
+          "index": "i-bb6684fb-ad70-49e1-b102-244bab37a566",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-030e18ed-cf76-45e7-ae14-aedbeb18e086",
+          "index": "i-b0309a2a-1381-4100-82e0-73e2db21e7c0",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-09abb908-4ad7-46a3-a966-c70170dd5428",
+          "index": "i-bec7176d-cc29-42f6-99e7-1bc9a6527c0b",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-96f5e2ef-9ff4-4957-8582-aa465f21b740",
+          "index": "i-05fc72ad-87d8-4a05-ada7-68ffe7adec4d",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "u1-2",
+      "kind": "tensor",
+      "label": "U•",
+      "x": 55,
+      "y": 23,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-e661d12e-2b4a-48ca-a1ed-ce4a868feace",
+          "index": "i-f5fba9e3-3d13-4174-93ba-15e29f31feef",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-5c1389d9-257f-4eb0-bb1f-c7cb62682adf",
+          "index": "i-ff482c95-7494-4155-b31d-f8eedcccc5a1",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-9f539a5c-c862-4145-9760-9eefd420dfde",
+          "index": "i-822a99df-9a7a-4d84-acb1-3a6a502f5b73",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-3b9b0693-863f-4c03-850f-fc26d8d250bb",
+          "index": "i-cb19b4b9-014c-4094-a0e9-2f2e9ae3cffc",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "u1-3",
+      "kind": "tensor",
+      "label": "U",
+      "x": 87,
+      "y": 23,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-1b4894ce-fcd1-4e85-99d2-8cdf76e69f73",
+          "index": "i-098caeba-6e7d-48ec-be58-8428d37f9bbc",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-de965883-856c-40e8-acb5-4f3c61405fd1",
+          "index": "i-37522b46-9d36-4664-9bf2-5609fa7cefa1",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-f7b5befd-ef8e-4481-924d-660365a0ba9c",
+          "index": "i-ce659f91-f57b-494c-af22-bb09221c2a46",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-fb48eb51-37af-4c9a-a3ee-11f1a8cca0c3",
+          "index": "i-32560e01-523f-46c3-96d2-7fb3c029b6ad",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "u1-4",
+      "kind": "tensor",
+      "label": "U",
+      "x": 119,
+      "y": 23,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-29441832-7665-4bfe-bf8b-7d966df61a0b",
+          "index": "i-ee5086eb-040c-4a52-ac7a-b7986a78b6df",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-cb5cb023-7331-474a-ad10-fb2c1f6251bd",
+          "index": "i-b2404cbd-9671-4f35-a4a0-cdf579387e50",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-fdb891e8-26b5-4ae8-9c3e-982f60b29eae",
+          "index": "i-118e5e5e-c900-434a-9d61-66b826c90a61",
+          "side": "right",
+          "port": {
+            "side": "right",
+            "slot": 2
+          }
+        },
+        {
+          "id": "a-96088437-333f-4b28-8299-469cef787026",
+          "index": "i-95242f11-108d-487f-b0be-4fa4274bf8aa",
+          "side": "right",
+          "port": {
+            "side": "right",
+            "slot": 8
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "w2-0",
+      "kind": "down-w",
+      "label": "W•",
+      "x": 23,
+      "y": 49,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-4bf5e9e8-3cbd-42c2-b8df-51025ee82fbf",
+          "index": "i-86504cc0-3873-43f9-b13b-7439ad9cf213",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-222f3527-3b8b-4802-a201-1958981d5490",
+          "index": "i-aa8a4fe4-1d9f-4817-ac8d-b55a278f56ae",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-bdb473b7-d447-4568-809c-ad286c2976dd",
+          "index": "i-d2e86b52-dae8-42f5-b5f2-75636f4bbc4d",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "w2-1",
+      "kind": "down-w",
+      "label": "W•",
+      "x": 87,
+      "y": 49,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-f94b6f11-2a47-421b-9dba-b67c682cc22e",
+          "index": "i-c88888ca-328c-4187-a524-8a7c4ad6fa01",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-1c745ea8-f0a8-4a2e-ae1a-f254033c0be1",
+          "index": "i-5d20295b-d876-4a58-96e3-25e2103fe615",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-05c2eeed-678b-4fec-9bc7-dbd5ddb26ab4",
+          "index": "i-8de7c9f8-b1b5-40e4-a968-7ee122d898c4",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "u2-0",
+      "kind": "tensor",
+      "label": "U",
+      "x": -9,
+      "y": 41,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-d75a1688-62e0-4469-a4b7-6fcd777408fe",
+          "index": "i-86504cc0-3873-43f9-b13b-7439ad9cf213",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-78ce177d-e00c-42a1-a06c-eec8f28c191f",
+          "index": "i-1b7529d4-83a8-4cf0-bf9a-64f5d6b8061a",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-01070201-c4d5-4773-bd74-7578307a2394",
+          "index": "i-67326e52-468f-45d6-a7c9-3836fb6f993c",
+          "side": "left",
+          "port": {
+            "side": "left",
+            "slot": 2
+          }
+        },
+        {
+          "id": "a-de6f07b9-82b4-4f05-bfef-5c05ee0fc98a",
+          "index": "i-be25243e-47c1-499c-b271-1a21fd64fa53",
+          "side": "left",
+          "port": {
+            "side": "left",
+            "slot": 8
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "u2-1",
+      "kind": "tensor",
+      "label": "U•",
+      "x": 55,
+      "y": 41,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-c1ec4e3b-f130-473d-804c-bfcf27a3e6f5",
+          "index": "i-aa8a4fe4-1d9f-4817-ac8d-b55a278f56ae",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-43348e30-c876-463c-8a0c-8d44cd370e76",
+          "index": "i-c88888ca-328c-4187-a524-8a7c4ad6fa01",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 9
+          }
+        },
+        {
+          "id": "a-95217c27-29fc-4234-bf04-64b4e8584e5c",
+          "index": "i-5b56f880-c776-45b9-ae1b-69549a8d9fb7",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-153f75a8-9a78-4cd7-839b-2aab05648e3b",
+          "index": "i-539ac49c-55d1-4e1f-97f2-6a4421a763f4",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 9
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "u2-2",
+      "kind": "tensor",
+      "label": "U",
+      "x": 119,
+      "y": 41,
+      "w": 10,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-fed96320-65dd-47fb-b5f6-ad056b09447f",
+          "index": "i-5d20295b-d876-4a58-96e3-25e2103fe615",
+          "side": "bottom",
+          "port": {
+            "side": "bottom",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-4790cb0b-d86b-4e54-88db-0d9710e5664e",
+          "index": "i-36f6ef06-57de-4e9a-945a-2cb44c57ab29",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 1
+          }
+        },
+        {
+          "id": "a-23e9e19e-6bed-4ad7-978b-3cd8c0403632",
+          "index": "i-f0d05655-7e2e-4807-8552-4cab2d2a5abc",
+          "side": "right",
+          "port": {
+            "side": "right",
+            "slot": 2
+          }
+        },
+        {
+          "id": "a-6131d9a9-d160-43f9-ac83-2927657b19bd",
+          "index": "i-52af9ad3-ab30-4a72-bbd8-6b1a08f7566b",
+          "side": "right",
+          "port": {
+            "side": "right",
+            "slot": 8
+          }
+        }
+      ],
+      "notation": "unitary"
+    },
+    {
+      "id": "ket-0",
+      "kind": "tensor",
+      "label": "|0χ⟩",
+      "x": 22,
+      "y": 57,
+      "w": 12,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-f976f013-ce99-4271-9ed2-6b7fb55462b5",
+          "index": "i-d2e86b52-dae8-42f5-b5f2-75636f4bbc4d",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 5
+          }
+        }
+      ],
+      "notation": "state"
+    },
+    {
+      "id": "ket-1",
+      "kind": "tensor",
+      "label": "|0χ⟩",
+      "x": 86,
+      "y": 57,
+      "w": 12,
+      "h": 4,
+      "axes": [
+        {
+          "id": "a-d461994c-7dc7-410a-ad4c-d9491b438a21",
+          "index": "i-8de7c9f8-b1b5-40e4-a968-7ee122d898c4",
+          "side": "top",
+          "port": {
+            "side": "top",
+            "slot": 5
+          }
+        }
+      ],
+      "notation": "state"
+    }
+  ],
+  "indices": [
+    {
+      "id": "i-6d855877-a660-40e8-9ee8-faee048b4cc9",
+      "dim": "d"
+    },
+    {
+      "id": "i-061d6a43-6add-4403-b97c-436eddd0158c",
+      "dim": "d"
+    },
+    {
+      "id": "i-28ed52da-9d7f-4872-b79f-cf556e908927",
+      "dim": "d"
+    },
+    {
+      "id": "i-7e9dfdb7-7a4a-4ef1-b5d6-5d38a46af26b",
+      "dim": "d"
+    },
+    {
+      "id": "i-4bdc1107-71c0-4c38-b618-5157b3b6c346",
+      "dim": "d"
+    },
+    {
+      "id": "i-3fedfaa1-eea2-4146-832f-4f7bb7846a46",
+      "dim": "d"
+    },
+    {
+      "id": "i-a6787cf6-8fe1-4328-9ed1-7bd609ede0c3",
+      "dim": "d"
+    },
+    {
+      "id": "i-e21b2550-9e04-40cf-9eec-a4fd3194b7c3",
+      "dim": "d"
+    },
+    {
+      "id": "i-43068fe1-4a3f-422f-9b87-bdcd864a1bc6",
+      "dim": "d"
+    },
+    {
+      "id": "i-cdbdfc9d-4c1e-4a93-a5a5-0393f0edcde5",
+      "dim": "d"
+    },
+    {
+      "id": "i-82d1ab7e-f358-46a8-a17c-c407dfde37cd",
+      "dim": "d"
+    },
+    {
+      "id": "i-bbcb1a7a-23b3-40bb-a4ba-d60af781a4fe",
+      "dim": "d"
+    },
+    {
+      "id": "i-9a9a72c0-6462-4420-9a3c-28f765cab119",
+      "dim": "d"
+    },
+    {
+      "id": "i-c47a270c-40b7-41f4-bd4b-6f92de3069fd",
+      "dim": "d"
+    },
+    {
+      "id": "i-177c47ea-b3e8-4a15-82c8-551707842d01",
+      "dim": "d"
+    },
+    {
+      "id": "i-efca8f91-948b-4a39-b6a1-944824eff332",
+      "dim": "d"
+    },
+    {
+      "id": "i-e6646af2-ddc5-4617-bcec-bee4ecffaa65",
+      "dim": "χ"
+    },
+    {
+      "id": "i-bb6684fb-ad70-49e1-b102-244bab37a566",
+      "dim": "χ"
+    },
+    {
+      "id": "i-b0309a2a-1381-4100-82e0-73e2db21e7c0",
+      "dim": "χ"
+    },
+    {
+      "id": "i-f5fba9e3-3d13-4174-93ba-15e29f31feef",
+      "dim": "χ"
+    },
+    {
+      "id": "i-ff482c95-7494-4155-b31d-f8eedcccc5a1",
+      "dim": "χ"
+    },
+    {
+      "id": "i-098caeba-6e7d-48ec-be58-8428d37f9bbc",
+      "dim": "χ"
+    },
+    {
+      "id": "i-37522b46-9d36-4664-9bf2-5609fa7cefa1",
+      "dim": "χ"
+    },
+    {
+      "id": "i-ee5086eb-040c-4a52-ac7a-b7986a78b6df",
+      "dim": "χ"
+    },
+    {
+      "id": "i-5804ed1b-a52d-4199-86b1-7be443c82c90",
+      "dim": "χ"
+    },
+    {
+      "id": "i-bec7176d-cc29-42f6-99e7-1bc9a6527c0b",
+      "dim": "χ"
+    },
+    {
+      "id": "i-05fc72ad-87d8-4a05-ada7-68ffe7adec4d",
+      "dim": "χ"
+    },
+    {
+      "id": "i-822a99df-9a7a-4d84-acb1-3a6a502f5b73",
+      "dim": "χ"
+    },
+    {
+      "id": "i-cb19b4b9-014c-4094-a0e9-2f2e9ae3cffc",
+      "dim": "χ"
+    },
+    {
+      "id": "i-ce659f91-f57b-494c-af22-bb09221c2a46",
+      "dim": "χ"
+    },
+    {
+      "id": "i-32560e01-523f-46c3-96d2-7fb3c029b6ad",
+      "dim": "χ"
+    },
+    {
+      "id": "i-b2404cbd-9671-4f35-a4a0-cdf579387e50",
+      "dim": "χ"
+    },
+    {
+      "id": "i-86504cc0-3873-43f9-b13b-7439ad9cf213",
+      "dim": "χ"
+    },
+    {
+      "id": "i-aa8a4fe4-1d9f-4817-ac8d-b55a278f56ae",
+      "dim": "χ"
+    },
+    {
+      "id": "i-c88888ca-328c-4187-a524-8a7c4ad6fa01",
+      "dim": "χ"
+    },
+    {
+      "id": "i-5d20295b-d876-4a58-96e3-25e2103fe615",
+      "dim": "χ"
+    },
+    {
+      "id": "i-1b7529d4-83a8-4cf0-bf9a-64f5d6b8061a",
+      "dim": "χ"
+    },
+    {
+      "id": "i-5b56f880-c776-45b9-ae1b-69549a8d9fb7",
+      "dim": "χ"
+    },
+    {
+      "id": "i-539ac49c-55d1-4e1f-97f2-6a4421a763f4",
+      "dim": "χ"
+    },
+    {
+      "id": "i-36f6ef06-57de-4e9a-945a-2cb44c57ab29",
+      "dim": "χ"
+    },
+    {
+      "id": "i-d2e86b52-dae8-42f5-b5f2-75636f4bbc4d",
+      "dim": "χ"
+    },
+    {
+      "id": "i-8de7c9f8-b1b5-40e4-a968-7ee122d898c4",
+      "dim": "χ"
+    },
+    {
+      "id": "i-03ac3698-0fd3-41db-8588-655c9c970144",
+      "dim": "d"
+    },
+    {
+      "id": "i-abc9eb99-85d8-45f9-90d5-0c8647ad1e00",
+      "dim": "d"
+    },
+    {
+      "id": "i-7e24fee3-db3e-490d-a59e-ded9dc5177f6",
+      "dim": "d",
+      "label": "41"
+    },
+    {
+      "id": "i-59c2b927-6d34-4128-a9bb-c73571b0770d",
+      "dim": "d",
+      "label": "42"
+    },
+    {
+      "id": "i-377553a5-97fa-4ec4-851e-daa1dcaab4dd",
+      "dim": "d",
+      "label": "43"
+    },
+    {
+      "id": "i-16ea76f8-4bfa-4e7d-9ca6-170d517981c7",
+      "dim": "d",
+      "label": "44"
+    },
+    {
+      "id": "i-48da631a-4f7e-4063-892a-aaadb583cb1d",
+      "dim": "d",
+      "label": "45"
+    },
+    {
+      "id": "i-2deae599-8ffc-4f2f-855a-cd96041b5254",
+      "dim": "d",
+      "label": "46"
+    },
+    {
+      "id": "i-d58b348b-676b-4cc9-a763-f41e1b7f0fa2",
+      "dim": "d",
+      "label": "47"
+    },
+    {
+      "id": "i-b5701377-0517-4560-bc18-61c6d3b64e8c",
+      "dim": "d",
+      "label": "0"
+    },
+    {
+      "id": "i-45cb450e-cf28-4197-bece-1fce6dda69b3",
+      "dim": "d",
+      "label": "1"
+    },
+    {
+      "id": "i-80b99fa5-32f4-4079-a348-5c1e4458d95e",
+      "dim": "d",
+      "label": "2"
+    },
+    {
+      "id": "i-45b60262-7367-4c4e-8625-759f5d4b7a25",
+      "dim": "d",
+      "label": "3"
+    },
+    {
+      "id": "i-3c1fa2a1-e5e8-4b43-afb9-1668902a154a",
+      "dim": "d",
+      "label": "4"
+    },
+    {
+      "id": "i-88b16c8e-9347-43db-9b4c-e862e7efc11a",
+      "dim": "d",
+      "label": "5"
+    },
+    {
+      "id": "i-1e8031d5-93b5-4134-9933-523a2bc0c591",
+      "dim": "d",
+      "label": "6"
+    },
+    {
+      "id": "i-e7d91684-2650-4e8c-ad0a-62d487da7154",
+      "dim": "d",
+      "label": "7"
+    },
+    {
+      "id": "i-6cec23d5-4512-4fae-94a9-5569b2a40e3a",
+      "dim": "d"
+    },
+    {
+      "id": "i-06be49f1-5048-44fc-8bbf-600fac092ab4",
+      "dim": "d"
+    },
+    {
+      "id": "i-897437cd-c938-4e90-b06a-be3cb5b03896",
+      "dim": "d",
+      "label": "8"
+    },
+    {
+      "id": "i-697ff425-3112-4692-a5a4-484402f8fefd",
+      "dim": "χ"
+    },
+    {
+      "id": "i-5c5c2c3f-3530-4222-98f3-2fb2d0e92fd3",
+      "dim": "χ"
+    },
+    {
+      "id": "i-118e5e5e-c900-434a-9d61-66b826c90a61",
+      "dim": "χ"
+    },
+    {
+      "id": "i-95242f11-108d-487f-b0be-4fa4274bf8aa",
+      "dim": "χ"
+    },
+    {
+      "id": "i-67326e52-468f-45d6-a7c9-3836fb6f993c",
+      "dim": "χ"
+    },
+    {
+      "id": "i-be25243e-47c1-499c-b271-1a21fd64fa53",
+      "dim": "χ"
+    },
+    {
+      "id": "i-f0d05655-7e2e-4807-8552-4cab2d2a5abc",
+      "dim": "χ"
+    },
+    {
+      "id": "i-52af9ad3-ab30-4a72-bbd8-6b1a08f7566b",
+      "dim": "χ"
+    }
+  ],
+  "output": [
+    "i-03ac3698-0fd3-41db-8588-655c9c970144",
+    "i-abc9eb99-85d8-45f9-90d5-0c8647ad1e00",
+    "i-7e24fee3-db3e-490d-a59e-ded9dc5177f6",
+    "i-59c2b927-6d34-4128-a9bb-c73571b0770d",
+    "i-377553a5-97fa-4ec4-851e-daa1dcaab4dd",
+    "i-16ea76f8-4bfa-4e7d-9ca6-170d517981c7",
+    "i-48da631a-4f7e-4063-892a-aaadb583cb1d",
+    "i-2deae599-8ffc-4f2f-855a-cd96041b5254",
+    "i-d58b348b-676b-4cc9-a763-f41e1b7f0fa2",
+    "i-b5701377-0517-4560-bc18-61c6d3b64e8c",
+    "i-45cb450e-cf28-4197-bece-1fce6dda69b3",
+    "i-80b99fa5-32f4-4079-a348-5c1e4458d95e",
+    "i-45b60262-7367-4c4e-8625-759f5d4b7a25",
+    "i-3c1fa2a1-e5e8-4b43-afb9-1668902a154a",
+    "i-88b16c8e-9347-43db-9b4c-e862e7efc11a",
+    "i-1e8031d5-93b5-4134-9933-523a2bc0c591",
+    "i-e7d91684-2650-4e8c-ad0a-62d487da7154",
+    "i-6cec23d5-4512-4fae-94a9-5569b2a40e3a",
+    "i-06be49f1-5048-44fc-8bbf-600fac092ab4",
+    "i-897437cd-c938-4e90-b06a-be3cb5b03896",
+    "i-697ff425-3112-4692-a5a4-484402f8fefd",
+    "i-5c5c2c3f-3530-4222-98f3-2fb2d0e92fd3",
+    "i-118e5e5e-c900-434a-9d61-66b826c90a61",
+    "i-95242f11-108d-487f-b0be-4fa4274bf8aa",
+    "i-67326e52-468f-45d6-a7c9-3836fb6f993c",
+    "i-be25243e-47c1-499c-b271-1a21fd64fa53",
+    "i-f0d05655-7e2e-4807-8552-4cab2d2a5abc",
+    "i-52af9ad3-ab30-4a72-bbd8-6b1a08f7566b"
+  ],
+  "notations": [
+    {
+      "id": "down-w",
+      "label": "Isometry",
+      "role": "isometry",
+      "shape": "polygon",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0.5,
+          1
+        ]
+      ]
+    }
+  ]
+}
