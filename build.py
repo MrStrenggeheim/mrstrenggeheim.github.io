@@ -436,6 +436,12 @@ def process_markdown(md_content: str) -> str:
             html
         )
         
+        # Reserve the final code-block geometry before Prism adds its tokens.
+        html = re.sub(
+            r'<pre><code class="(language-[^"\s]+)">',
+            r'<pre class="line-numbers \1"><code class="\1">',
+            html
+        )
         return html
     except Exception as e:
         print(f"Pandoc error: {e}")

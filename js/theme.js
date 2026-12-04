@@ -10,7 +10,7 @@
 
     // Get stored theme or default to dark
     function getStoredTheme() {
-        return localStorage.getItem(STORAGE_KEY) || DARK;
+        return localStorage.getItem(STORAGE_KEY) || document.documentElement.dataset.theme || DARK;
     }
 
     // Apply theme to document

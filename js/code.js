@@ -1,21 +1,9 @@
-/**
- * Code Block Enhancements
- * - Adds line-numbers class to all code blocks
- * - Ensures Prism.js applies properly
- */
-
-document.addEventListener('DOMContentLoaded', function () {
-    // Add line-numbers class to all pre elements for Prism line numbers plugin
-    document.querySelectorAll('pre').forEach(function (pre) {
-        pre.classList.add('line-numbers');
-    });
-
-    // Re-highlight if Prism is available (in case DOM was modified)
-    if (typeof Prism !== 'undefined') {
-        Prism.highlightAll();
-    }
-
-    document.querySelectorAll('.copy-to-clipboard-button').forEach(function (button) {
+// Style the toolbar after Prism creates it, including asynchronously loaded languages.
+if (typeof Prism !== 'undefined') {
+    Prism.hooks.add('complete', function (env) {
+        const toolbar = env.element.closest('div.code-toolbar');
+        const button = toolbar?.querySelector('.copy-to-clipboard-button');
+        if (!button || button.querySelector('.code-copy__icon')) return;
         button.title = 'Copy code';
         const label = button.querySelector('span');
         label.classList.add('sr-only');
@@ -23,4 +11,4 @@ document.addEventListener('DOMContentLoaded', function () {
         label.setAttribute('aria-atomic', 'true');
         button.insertAdjacentHTML('beforeend', '<svg class="code-copy__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons.svg#icon-copy"></use></svg><svg class="code-copy__check" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons.svg#icon-check"></use></svg>');
     });
-});
+}
